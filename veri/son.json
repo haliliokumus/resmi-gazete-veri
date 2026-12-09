@@ -1,28 +1,47 @@
 {
- "tarih": "2026-12-08",
- "tarih_metin": "8 Aralık 2026",
- "sayi": 33454,
- "kaynak": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261208.htm",
- "pdf": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261208.pdf",
+ "tarih": "2026-12-09",
+ "tarih_metin": "9 Aralık 2026",
+ "sayi": 33455,
+ "kaynak": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261209.htm",
+ "pdf": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261209.pdf",
  "bolumler": [
   {
    "ad": "Yürütme ve İdare Bölümü",
    "gruplar": [
     {
-     "ad": "Yönetmelikler",
+     "ad": "Milletlerarası Andlaşma",
      "maddeler": [
       {
-       "baslik": "Eskişehir Osmangazi Üniversitesi Lisansüstü Eğitim ve Öğretim Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
-       "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261208-1.htm"
-      },
+       "baslik": "Türkiye Üniversite Hastaneleri Dayanıklılık Projesine İlişkin Olarak Uluslararası İmar ve Kalkınma Bankası ile İmzalanan Hibe Anlaşması",
+       "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261209-1.pdf"
+      }
+     ]
+    },
+    {
+     "ad": "Yönetmelik",
+     "maddeler": [
       {
-       "baslik": "İstanbul Beykent Üniversitesi Ana Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
-       "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261208-2.htm"
+       "baslik": "İstanbul Kültür Üniversitesi Sürdürülebilir Kalkınma Uygulama ve Araştırma Merkezi Yönetmeliği",
+       "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261209-2.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Yargı Bölümü",
+   "gruplar": [
+    {
+     "ad": "Danıştay Kararı",
+     "maddeler": [
+      {
+       "baslik": "Danıştay Dördüncü Dairesine Ait Karar",
+       "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261209-3.pdf"
       }
      ]
     }
    ]
   }
  ],
- "guncellendi": "2026-12-08T18:56+03:00"
+ "guncellendi": "2026-12-09T08:42+03:00"
 }
