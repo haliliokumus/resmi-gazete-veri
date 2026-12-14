@@ -1,5 +1,10 @@
 [
  {
+  "tarih": "2026-12-14",
+  "tarih_metin": "14 Aralık 2026",
+  "sayi": 33460
+ },
+ {
   "tarih": "2026-12-13",
   "tarih_metin": "13 Aralık 2026",
   "sayi": 33459
@@ -143,10 +148,5 @@
   "tarih": "2026-11-15",
   "tarih_metin": "15 Kasım 2026",
   "sayi": 33431
- },
- {
-  "tarih": "2026-11-14",
-  "tarih_metin": "14 Kasım 2026",
-  "sayi": 33430
  }
 ]
