@@ -1,9 +1,9 @@
 {
- "tarih": "2026-12-28",
- "tarih_metin": "28 Aralık 2026",
- "sayi": 33474,
- "kaynak": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261228.htm",
- "pdf": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261228.pdf",
+ "tarih": "2026-12-29",
+ "tarih_metin": "29 Aralık 2026",
+ "sayi": 33475,
+ "kaynak": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261229.htm",
+ "pdf": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261229.pdf",
  "bolumler": [
   {
    "ad": "Yürütme ve İdare Bölümü",
@@ -12,38 +12,52 @@
      "ad": "Yönetmelikler",
      "maddeler": [
       {
-       "baslik": "Ankara Hacı Bayram Veli Üniversitesi Yapay Zeka Hukuku Uygulama ve Araştırma Merkezi Yönetmeliği",
-       "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261228-1.htm"
+       "baslik": "İcra ve İflâs Kanunu Uyarınca Elektronik Ortamda Yapılacak Satışların Usulü Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+       "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261229-1.htm"
       },
       {
-       "baslik": "Ankara Yıldırım Beyazıt Üniversitesi Kariyer Planlaması ve Yönetimi Uygulama ve Araştırma Merkezi Yönetmeliği",
-       "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261228-2.htm"
+       "baslik": "Sağlık Hizmetlerinin Denetimine İlişkin Usul ve Esaslar Hakkında Yönetmelik",
+       "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261229-2.htm"
       },
       {
-       "baslik": "İstanbul Arel Üniversitesi Ana Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
-       "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261228-3.htm"
-      },
-      {
-       "baslik": "İstanbul Arel Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği",
-       "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261228-4.htm"
-      },
-      {
-       "baslik": "Orta Doğu Teknik Üniversitesi Lisansüstü Eğitim Öğretim Yönetmeliği",
-       "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261228-5.htm"
+       "baslik": "Uluslararası Sağlık Turizmi ve Turistin Sağlığı Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+       "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261229-3.htm"
       }
      ]
     },
     {
-     "ad": "Genelge",
+     "ad": "Tebliğler",
      "maddeler": [
       {
-       "baslik": "IV. Ulusal İş Sağlığı ve Güvenliği Politika Belgesi (2027-2031) ile İlgili 2026/17 Sayılı Cumhurbaşkanlığı Genelgesi",
-       "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261228-6.pdf"
+       "baslik": "2027 Yılı Arabuluculuk Asgari Ücret Tarifesi",
+       "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261229-4.htm"
+      },
+      {
+       "baslik": "Milli Emlak Genel Tebliği (Sıra No: 429)",
+       "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261229-5.htm"
+      },
+      {
+       "baslik": "İthalatta Kota ve Tarife Kontenjanı İdaresine İlişkin Tebliğ (No: 2026/11)",
+       "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261229-6.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Yargı Bölümü",
+   "gruplar": [
+    {
+     "ad": "Danıştay Kararı",
+     "maddeler": [
+      {
+       "baslik": "Danıştay Dördüncü Dairesine Ait Karar",
+       "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261229-7.pdf"
       }
      ]
     }
    ]
   }
  ],
- "guncellendi": "2026-12-28T16:41+03:00"
+ "guncellendi": "2026-12-29T06:41+03:00"
 }
